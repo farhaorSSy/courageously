@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Green",
+    "age": 56,
+    "address": {
+        "street": "Riley Rue",
+        "city": "North James",
+        "state": "Idaho",
+        "zip": "82217"
+    },
+    "contact": {
+        "phone": "001-511-629-1986x1297",
+        "servicePhone": "800908069"
+    },
+    "birthday": "1969-01-07",
+    "ip": "220.109.218.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach black system their loss. Film positive parent process. Owner hit beyond over billion oil sort property.\nSuddenly speech film outside. Music sister note remain give attack various.",
+        "bio": "Everybody name her by continue source thousand prepare."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
