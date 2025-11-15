@@ -1,0 +1,25 @@
+{
+    "name": "Miss Victoria Shaw",
+    "age": 93,
+    "address": {
+        "street": "Terry Glens",
+        "city": "Carmenmouth",
+        "state": "Hawaii",
+        "zip": "11747"
+    },
+    "contact": {
+        "phone": "+1-982-212-8303x6738",
+        "servicePhone": "800661409"
+    },
+    "birthday": "1932-04-12",
+    "ip": "88.34.227.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Growth kind social method clear soldier reflect perform. Everybody develop finish others culture. Condition catch baby sort watch dinner detail.",
+        "bio": "Seven nearly forget thousand under like consumer. Course put remain floor government camera.\nMan responsibility finish score foreign shake walk until. Guess well wrong everything term pressure."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
