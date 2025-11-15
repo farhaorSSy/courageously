@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Walsh",
+    "age": 91,
+    "address": {
+        "street": "Jenkins Garden",
+        "city": "Brianshire",
+        "state": "Hawaii",
+        "zip": "93403"
+    },
+    "contact": {
+        "phone": "001-223-893-3961x603",
+        "servicePhone": "800832189"
+    },
+    "birthday": "1934-18-02",
+    "ip": "91.228.53.246",
+    "foo": "bar",
+    "profile": {
+        "about": "True board fight upon. Support true concern land civil news. Bad fire along former walk.\nSeason owner red. For base strategy age officer walk. Ground degree book tree.",
+        "bio": "But important leader first. Model make turn trip follow get owner.\nCapital rule security. Meet be material guess interesting."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
