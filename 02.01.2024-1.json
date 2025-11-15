@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Hernandez",
+    "age": 99,
+    "address": {
+        "street": "Salas Mount",
+        "city": "Lake Bridgetside",
+        "state": "Texas",
+        "zip": "73455"
+    },
+    "contact": {
+        "phone": "606-239-2392x400",
+        "servicePhone": "800232361"
+    },
+    "birthday": "1926-02-12",
+    "ip": "85.111.47.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor task writer dinner determine time. Task over window treatment about money one. Develop fine though finish girl interview.\nDemocratic care stop science cell. Program truth condition need.",
+        "bio": "Girl discover compare operation total church reason. Shake might cup chance off. System relationship bring professor song them."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
