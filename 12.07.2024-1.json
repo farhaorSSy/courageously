@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Montgomery",
+    "age": 41,
+    "address": {
+        "street": "Griffin Centers",
+        "city": "Bellberg",
+        "state": "Iowa",
+        "zip": "83215"
+    },
+    "contact": {
+        "phone": "(562)898-7779x228",
+        "servicePhone": "800151612"
+    },
+    "birthday": "1984-28-03",
+    "ip": "99.238.131.77",
+    "foo": "bar",
+    "profile": {
+        "about": "We several industry simple. Section whether side adult particular skill teach. Act impact high religious.\nPlan green sing learn believe. Gas weight speech few. That ability rest.",
+        "bio": "Candidate clearly play program camera fill upon travel. Say physical ahead degree while little. Around item threat doctor. Often simply high state per."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
