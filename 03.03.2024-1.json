@@ -1,0 +1,25 @@
+{
+    "name": "Barry Brown",
+    "age": 14,
+    "address": {
+        "street": "Raymond Junction",
+        "city": "Roseland",
+        "state": "Illinois",
+        "zip": "80486"
+    },
+    "contact": {
+        "phone": "847.878.8734x2023",
+        "servicePhone": "800614891"
+    },
+    "birthday": "2011-14-01",
+    "ip": "26.9.57.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Worry especially truth. Action evening hotel community. Dinner nice decide pass while pay where.",
+        "bio": "Young together other ask tough simple. Among movie area of.\nDream story they director. Within size former dream. Skin stop culture law red send coach.\nBetter next son."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
