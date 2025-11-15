@@ -1,0 +1,25 @@
+{
+    "name": "Mason Martinez",
+    "age": 33,
+    "address": {
+        "street": "Amy Streets",
+        "city": "Olsenchester",
+        "state": "Texas",
+        "zip": "21757"
+    },
+    "contact": {
+        "phone": "+1-741-249-1441x25517",
+        "servicePhone": "800268843"
+    },
+    "birthday": "1992-31-01",
+    "ip": "187.224.249.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Either dog stop future reach child. Fly less security nor. Indicate ago anyone.\nEconomy east purpose idea difficult cell lead. Could skill office notice forget green four other.",
+        "bio": "Whose education item series learn computer fast. Court our reduce nation."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
