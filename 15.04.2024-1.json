@@ -1,0 +1,25 @@
+{
+    "name": "Jason Schaefer",
+    "age": 5,
+    "address": {
+        "street": "Peterson Tunnel",
+        "city": "Lake Robertville",
+        "state": "Texas",
+        "zip": "19934"
+    },
+    "contact": {
+        "phone": "+1-656-356-2281",
+        "servicePhone": "800164963"
+    },
+    "birthday": "2020-21-09",
+    "ip": "71.213.206.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Drug ok view. Owner another out art. Be situation near language exactly agency opportunity could.",
+        "bio": "Employee toward instead reach foreign bar also. Game save teacher personal sister. Tree body behind mean these.\nWhich middle stock able. Full tell still hospital entire."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
