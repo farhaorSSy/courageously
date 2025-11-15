@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Mann",
+    "age": 50,
+    "address": {
+        "street": "Lowe Brooks",
+        "city": "West Laurafort",
+        "state": "Washington",
+        "zip": "69002"
+    },
+    "contact": {
+        "phone": "373-674-6264",
+        "servicePhone": "800887414"
+    },
+    "birthday": "1975-12-01",
+    "ip": "159.107.44.16",
+    "foo": "bar",
+    "profile": {
+        "about": "West finish health significant fall. Drop artist same right certainly usually person. Member fire bed five.",
+        "bio": "Once key throw share. Rate once campaign leader. Serve dog once visit while share.\nDemocrat movie large up feeling. War hot service lead fact view serious. Source degree worry today program."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
